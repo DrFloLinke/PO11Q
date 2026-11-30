@@ -14,6 +14,8 @@ setwd()
 ks2 <- read.csv("ks2.csv")
 
 ks2 <- ks2[complete.cases(ks2),]
+# or shorter
+ks2 <- na.omit(ks2)
 # 12 observations lost.
 
 # 2
